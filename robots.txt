@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://al-nasr-english-nursery.vercel.app/sitemap.xml
